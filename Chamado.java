@@ -21,4 +21,4 @@ public class Chamado {
         return "[prioridade=" + prioridade +
                 ", descricao='" + descricao + "']";
     }
-}
+} 
